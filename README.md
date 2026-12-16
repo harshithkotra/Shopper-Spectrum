@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛒 Shopper Spectrum: Customer Segmentation and Product Recommendations in E-Commerce
 
 ## 📌 Project Overview
@@ -206,5 +207,9 @@ Shopper-Spectrum/
 GitHub: https://github.com/harshithkotra
 
 ## 📌 Conclusion
-
+code README.md
 Shopper Spectrum demonstrates how Machine Learning and data analytics can transform retail transaction data into actionable business insights through customer segmentation and personalized product recommendations.
+=======
+# Shopper-Spectrum
+Customer Segmentation and Product Recommendations in E-Commerce using Machine Learning
+>>>>>>> 06b18d8b429e5b061d3eb9906c1054e73db0cda5
